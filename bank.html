@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Payment</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+<style>
+body {
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CAT ANIMATION */
+.cat {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border: 6px solid white;
+    border-radius: 50%;
+    opacity: 0.15;
+    animation: rotate 5s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.card {
+    background: rgba(0,0,0,0.9);
+    border: 1px solid white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cat"></div>
+
+<div class="card p-4" style="width:350px;">
+    <h4 class="text-center mb-3">Bank Payment</h4>
+
+    <input type="text" id="card" class="form-control mb-3" placeholder="Enter Visa Card Number">
+
+    <button class="btn btn-light w-100" onclick="pay()">Proceed</button>
+</div>
+
+<script>
+function pay(){
+    let card = document.getElementById("card").value;
+
+    if(card.length < 8){
+        alert("Invalid Card Number");
+    } else {
+        alert("Thanks For Buy Our Plan\nMassage Us Your Email You Will Receive Your Id Password In 3 Hours.");
+    }
+}
+</script>
+
+</body>
+</html>

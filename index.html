@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GitHub Subscription Limited</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+body {
+    background: black;
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* CAT SHADOW */
+.cat {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 6px solid white;
+    border-radius: 50%;
+    opacity: 0.1;
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    from { transform: scale(1); opacity: 0.1; }
+    to { transform: scale(1.1); opacity: 0.3; }
+}
+
+.card {
+    background: rgba(0,0,0,0.8);
+    border: 1px solid white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cat"></div>
+
+<div class="card p-4" style="width:350px;">
+    <h4 class="text-center mb-3">Login</h4>
+
+    <input type="text" id="id" class="form-control mb-2" placeholder="Enter ID">
+    <input type="password" id="pass" class="form-control mb-3" placeholder="Password">
+
+    <button class="btn btn-light w-100" onclick="login()">Login</button>
+</div>
+
+<script>
+function login(){
+    let id = document.getElementById("id").value;
+    let pass = document.getElementById("pass").value;
+
+    if(id === "1612431" && pass === "12345678"){
+        window.location.href = "plans.html";
+    } else {
+        alert("Wrong ID or Password");
+    }
+}
+</script>
+
+</body>
+</html>
